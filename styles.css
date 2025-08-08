@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+:root {
+    --azul-brawl: #1E90FF;
+    --amarelo-brawl: #FFD700;
+    --vermelho-brawl: #FF4040;
+    --roxo-brawl: #6A0DAD;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Luckiest Guy', cursive;
+    background-color: var(--azul-brawl);
+    color: white;
+}
+
+header {
+    background-color: var(--amarelo-brawl);
+    border-bottom: 5px solid var(--vermelho-brawl);
+}
+
+.nav-link {
+    color: var(--roxo-brawl);
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: var(--vermelho-brawl);
+}
+
+.inicio-fundo {
+    background-image: url('img/brawl-stars-logo-0.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    border: 5px solid var(--vermelho-brawl);
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+}
+
+.botao-inicio {
+    background-color: var(--vermelho-brawl);
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+
+.botao-inicio:hover {
+    background-color: var(--amarelo-brawl);
+    color: black;
+}
+
+.display-4 {
+    text-shadow: 3px 3px var(--roxo-brawl);
+}
+
+#brawl {
+    padding-top: 5rem;
+    background: url('img/estrela-brawl.png') top right no-repeat;
+    background-size: 180px 180px;
+}
+
+h2 {
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 2.5em;
+    color: var(--amarelo-brawl);
+}
+
+#galeria {
+    background-color: var(--roxo-brawl);
+    border-top: 5px solid var(--amarelo-brawl);
+    border-bottom: 5px solid var(--amarelo-brawl);
+}
+
+.fundo-galeria {
+    background: url('img/estrela-brawl.png') bottom right no-repeat;
+    background-size: 100px 100px;
+}
+
+#contato {
+    background-image: url('img/fundo-brawl.jpg');
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 4px solid var(--amarelo-brawl);
+}
+
+.formulario button {
+    background-color: var(--vermelho-brawl);
+    border: none;
+    color: white;
+}
+
+.formulario button:hover {
+    background-color: var(--amarelo-brawl);
+    color: black;
+}
+
+footer {
+    background-color: var(--amarelo-brawl);
+    color: black;
+    border-top: 5px solid var(--vermelho-brawl);
+}
